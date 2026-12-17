@@ -215,7 +215,8 @@ Execute the program using runserver command.
 
 
 ## OUTPUT
-<img width="1919" height="1034" alt="image" src="https://github.com/user-attachments/assets/44c24e67-edc6-466f-a3d9-5244611e65c6" />
+
+<img width="1802" height="872" alt="WEB 04 IMG" src="https://github.com/user-attachments/assets/6e7ae7a9-1e3a-466c-9156-4f0b82f5643d" />
 
 
 
